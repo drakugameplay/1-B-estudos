@@ -594,7 +594,8 @@ studyContent["Matemática"] = [
 `]
 ];
 
-document.getElementById("contentCount").textContent = Object.values(studyContent).reduce((total, items) => total + items.length, 0);
+const contentCountElement=document.getElementById("contentCount");
+if(contentCountElement) contentCountElement.textContent = Object.values(studyContent).reduce((total, items) => total + items.length, 0);
 const subjects=[
 ["Matemática","📐","Geral"],["Português","📚","Geral"],["Física","⚡","Geral"],["Química","🧪","Geral"],["Biologia","🧬","Geral"],["História","🏛️","Geral"],["Geografia","🌎","Geral"],["Filosofia","💭","Geral"],["Sociologia","👥","Geral"],["Inglês","🔤","Geral"],["Espanhol","🇪🇸","Geral"],["Artes","🎨","Geral"],["Educação Física","🏃","Geral"],["Metrologia Dimensional","🛠️","Eletromecânica"],["Eletricidade I","🔌","Eletromecânica"],["HST","🦺","Eletromecânica"],
 ];
