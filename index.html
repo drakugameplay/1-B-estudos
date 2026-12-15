@@ -893,7 +893,7 @@ const areaTargets={
  "Ciências Humanas":["homeAreaHumanas","subjectsAreaHumanas"]
 };
 const technicalHomeGrid=document.querySelector("#technicalHomeGrid"),technicalGrid=document.querySelector("#technicalGrid");
-function card(s){const unlocked=["Português","Educação Física","Física","Matemática","Química","Biologia","Espanhol","Artes","Inglês","Sociologia","Filosofia"].includes(s[0]);const locked=s[2]==="Geral"&&!unlocked;return `<button class="subject ${locked?"locked":""}" ${locked?"disabled aria-disabled=\"true\"":"data-subject=\""+s[0]+"\""}><span class="icon">${s[1]}</span><strong>${s[0]}</strong><small>${s[2]}</small>${locked?`<span class="lock-label">🔒 BLOQUEADA • EM ANDAMENTO</span>`:""}</button>`}
+function card(s){const unlocked=["Português","Educação Física","Física","Matemática","Química","Biologia","Espanhol","Artes","Inglês","Sociologia","Filosofia","Geografia"].includes(s[0]);const locked=s[2]==="Geral"&&!unlocked;return `<button class="subject ${locked?"locked":""}" ${locked?"disabled aria-disabled=\"true\"":"data-subject=\""+s[0]+"\""}><span class="icon">${s[1]}</span><strong>${s[0]}</strong><small>${s[2]}</small>${locked?`<span class="lock-label">🔒 BLOQUEADA • EM ANDAMENTO</span>`:""}</button>`}
 function render(filter=""){
  let f=filter.toLocaleLowerCase("pt-BR");
  Object.entries(areaGroups).forEach(([area,names])=>{
